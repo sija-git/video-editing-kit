@@ -1,0 +1,25 @@
+{
+  "name": "reel-remotion",
+  "private": true,
+  "description": "Remotion compositions for the reels: motion graphics, captions, proof cards, full reel assembly",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "still": "remotion still src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/bangers": "^5.1.0",
+    "@fontsource/manrope": "5.3.0",
+    "@fontsource/montserrat": "^5.1.0",
+    "@remotion/cli": "4.0.535",
+    "@remotion/fonts": "4.0.535",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.535"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

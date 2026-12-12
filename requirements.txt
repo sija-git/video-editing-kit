@@ -1,0 +1,6 @@
+numpy
+pillow
+faster-whisper
+imageio-ffmpeg
+opencv-python-headless<5
+av<15  # faster-whisper 1.2 passes metadata_errors, removed in PyAV 15+; on Windows install with --only-binary=:all: (14.2.0 has wheels)

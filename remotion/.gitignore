@@ -1,0 +1,5 @@
+node_modules/
+out/
+public/_assets/
+public/demo/
+.props/
